@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Page_noClass</class>
+ <widget class="QWidget" name="Page_noClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>272</width>
+    <height>143</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>272</width>
+    <height>143</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>272</width>
+    <height>143</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>取消关机</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QPushButton {
+    border: 1px solid #666666; /* 基础边框 */
+    background-color: #f0f0f0; /* 正常状态背景色，贴近原生 */
+    padding: 5px; /* 可选：增加内边距，按钮更美观 */
+    border-radius: 2px; /* 可选：轻微圆角，贴近原生样式 */
+}
+
+/* 鼠标悬停状态（反馈1：鼠标移上去变色） */
+QPushButton:hover {
+    background-color: #e5e5e5; /* 比正常状态暗一点 */
+    border-color: #555555; /* 边框略深 */
+}
+
+/* 鼠标按下状态（反馈2：点击时变色） */
+QPushButton:pressed {
+    background-color: #d0d0d0; /* 比悬停状态更暗 */
+    border-color: #444444; /* 边框更深 */
+    /* 可选：按下时轻微偏移，模拟按压感 */
+    padding-left: 6px;
+    padding-top: 6px;
+}
+
+</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>10</y>
+     <width>191</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>15</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>已取消关机！</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_yes">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>100</y>
+     <width>81</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>确认</string>
+   </property>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>

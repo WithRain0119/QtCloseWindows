@@ -1,0 +1,2 @@
+# QtCloseWindows
+

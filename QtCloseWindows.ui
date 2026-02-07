@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>QtCloseWindowsClass</class>
+ <widget class="QWidget" name="QtCloseWindowsClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>272</width>
+    <height>143</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <family>微软雅黑</family>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>关机</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QPushButton {
+    border: 1px solid #666666; /* 基础边框 */
+    background-color: #f0f0f0; /* 正常状态背景色，贴近原生 */
+    padding: 5px; /* 可选：增加内边距，按钮更美观 */
+    border-radius: 2px; /* 可选：轻微圆角，贴近原生样式 */
+}
+
+/* 鼠标悬停状态（反馈1：鼠标移上去变色） */
+QPushButton:hover {
+    background-color: #e5e5e5; /* 比正常状态暗一点 */
+    border-color: #555555; /* 边框略深 */
+}
+
+/* 鼠标按下状态（反馈2：点击时变色） */
+QPushButton:pressed {
+    background-color: #d0d0d0; /* 比悬停状态更暗 */
+    border-color: #444444; /* 边框更深 */
+    /* 可选：按下时轻微偏移，模拟按压感 */
+    padding-left: 6px;
+    padding-top: 6px;
+}
+
+</string>
+  </property>
+  <widget class="QLabel" name="label_down">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>120</y>
+     <width>141</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Arial</family>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Made by ChangEnming</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_ask">
+   <property name="geometry">
+    <rect>
+     <x>105</x>
+     <y>20</y>
+     <width>61</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>微软雅黑</family>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>确认关机</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_yes">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>60</y>
+     <width>91</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>宋体</family>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 0, 0);</string>
+   </property>
+   <property name="text">
+    <string>确认</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_no">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>60</y>
+     <width>91</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>宋体</family>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>取消</string>
+   </property>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources>
+  <include location="QtCloseWindows.qrc"/>
+ </resources>
+ <connections/>
+</ui>

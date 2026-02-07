@@ -1,0 +1,361 @@
+﻿   Qt/MSBuild: 3.4.1.0
+  Reading Qt configuration (D:/Qt/6.10.1/msvc2022_64/bin/qmake)
+   Qt: 6.10.1
+  uic Page_no.ui
+  uic Page_yes.ui
+  uic QtCloseWindows.ui
+  rcc QtCloseWindows.qrc
+  moc QtCloseWindows.h
+  moc Page_yes.h
+  moc Page_no.h
+   RCC: Warning: No resources in 'D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.qrc'.
+  Page_no.cpp
+  Page_yes.cpp
+  QtCloseWindows.cpp
+  main.cpp
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x16f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x5b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x170 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x62 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x171 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x64 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x172 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x66 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x174 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x68 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x175 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x69 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x179 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x6a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x17c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x6b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x17d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x72 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x183 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x75 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x184 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x77 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x185 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x7b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x187 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x7c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x188 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x7d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x18a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x7f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x18d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x84 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x18e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x86 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x87 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x18f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x303 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x191 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x195 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x305 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x197 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x306 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x198 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x307 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x19a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\main.cpp(1,1): warning C4828: 文件包含在偏移 0x308 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x19b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x19c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x193 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x19d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x195 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3c5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x196 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3c7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x197 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3c8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x198 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3ca 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x199 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3ce 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x19a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3d5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x19d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3d6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3d7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3d8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3d9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3db 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3df 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1aa 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3e1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x3e2 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1ab 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x4f3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1ad 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x4f4 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1b1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x4f5 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1b3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x4f6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x202 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x4f8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x204 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x4f9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x4fc 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x506 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x211 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x508 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x214 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x50c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x219 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x50e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x21a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“main.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x512 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x513 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x514 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x515 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x560 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x561 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x562 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x563 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x565 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x566 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x569 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x717 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x719 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x71c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x71e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x71f 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x721 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x722 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.cpp(1,1): warning C4828: 文件包含在偏移 0x72a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x193 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x195 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x196 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x197 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x198 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x199 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x19a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x19d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1aa 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1ab 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1ad 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1b1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1b3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x202 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x204 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x211 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x214 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x219 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x21a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows.cpp”)
+  
+  qrc_QtCloseWindows.cpp
+  moc_QtCloseWindows.cpp
+  moc_Page_yes.cpp
+  moc_Page_no.cpp
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x193 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x195 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x196 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x197 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x198 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x199 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x19a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x19d 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a6 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a7 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a8 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1a9 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1aa 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1ab 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1ad 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1b1 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x1b3 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x202 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x204 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20b 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20c 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x20e 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x211 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x214 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x219 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+D:\CodeProjects\QtProjects\QtCloseWindows\QtCloseWindows.h(1,1): warning C4828: 文件包含在偏移 0x21a 处开始的字符，该字符在当前源字符集中无效(代码页 65001)。
+  (编译源文件“QtCloseWindows/x64/Release/qt/moc/moc_QtCloseWindows.cpp”)
+  
+main.obj : warning LNK4229: 遇到无效的指令“/manifest:<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'> <trustInfo xmlns='urn:schemas-microsoft-com:asm.v3'> <security> <requestedPrivileges> <requestedExecutionLevel level='requireAdministrator' uiAccess='false'/> </requestedPrivileges> </security> </trustInfo> </assembly>”；已忽略
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 200 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  QtCloseWindows.vcxproj -> D:\CodeProjects\QtProjects\QtCloseWindows\x64\Release\QtCloseWindows.exe
